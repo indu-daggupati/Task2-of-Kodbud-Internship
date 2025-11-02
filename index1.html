@@ -1,0 +1,88 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Google</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link href="https://fonts.googleapis.com/css2?family=Roboto:wght@400;500&display=swap" rel="stylesheet" />
+    <link rel="stylesheet" href="google.css" />
+  </head>
+  <body>
+    <header class="g-header" role="banner">
+      <nav class="g-nav" aria-label="Top">
+        <ul>
+          <li><a href="#">Gmail</a></li>
+          <li><a href="#">Images</a></li>
+          <li>
+            <button class="apps" aria-label="Google apps" title="Google apps">
+              <span></span><span></span><span></span>
+              <span></span><span></span><span></span>
+              <span></span><span></span><span></span>
+            </button>
+          </li>
+          <li><a class="btn btn-primary" href="#">Sign in</a></li>
+        </ul>
+      </nav>
+    </header>
+
+    <main class="g-main" role="main">
+      <h1 class="logo" aria-label="Google">
+        <span class="g">G</span><span class="o1">o</span><span class="o2">o</span><span class="g2">g</span><span class="l">l</span><span class="e">e</span>
+      </h1>
+
+      <form class="search" role="search" aria-label="Search">
+        <div class="search-bar">
+          <span class="icon left" aria-hidden="true">
+            <!-- magnifier -->
+            <svg width="20" height="20" viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg">
+              <circle cx="11" cy="11" r="7" stroke="currentColor" stroke-width="2" />
+              <path d="M20 20L16.65 16.65" stroke="currentColor" stroke-width="2" stroke-linecap="round" />
+            </svg>
+          </span>
+          <input type="text" aria-label="Search" autofocus />
+          <span class="icon right" aria-hidden="true">
+            <!-- mic -->
+            <svg width="20" height="20" viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg">
+              <rect x="9" y="3" width="6" height="10" rx="3" stroke="currentColor" stroke-width="2" />
+              <path d="M12 17v3" stroke="currentColor" stroke-width="2" stroke-linecap="round" />
+              <path d="M7 13a5 5 0 0 0 10 0" stroke="currentColor" stroke-width="2" stroke-linecap="round" />
+            </svg>
+          </span>
+          <span class="icon right" aria-hidden="true">
+            <!-- lens -->
+            <svg width="20" height="20" viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg">
+              <circle cx="12" cy="12" r="6" stroke="currentColor" stroke-width="2" />
+              <rect x="17" y="17" width="4" height="4" rx="1" stroke="currentColor" stroke-width="2" />
+            </svg>
+          </span>
+        </div>
+        <div class="search-actions">
+          <button type="button">Google Search</button>
+          <button type="button">I'm Feeling Lucky</button>
+        </div>
+      </form>
+
+      <div class="lang">Google offered in: <a href="#">हिन्दी</a> <a href="#">বাংলা</a> <a href="#">తెలుగు</a> <a href="#">मराठी</a> <a href="#">தமிழ்</a></div>
+    </main>
+
+    <footer class="g-footer" role="contentinfo">
+      <div class="country">India</div>
+      <div class="footer-links">
+        <div class="left">
+          <a href="#">About</a>
+          <a href="#">Advertising</a>
+          <a href="#">Business</a>
+          <a href="#">How Search works</a>
+        </div>
+        <div class="right">
+          <a href="#">Privacy</a>
+          <a href="#">Terms</a>
+          <a href="#">Settings</a>
+        </div>
+      </div>
+    </footer>
+  </body>
+  </html>
+
